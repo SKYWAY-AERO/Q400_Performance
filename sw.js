@@ -1,4 +1,4 @@
-const V='q400perf-bc3ce44749',PACK='app-6bf04c8b84.dat',FILES=[PACK,'manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+const V='q400perf-8e29628118',PACK='app-1f53e7a649.dat',FILES=[PACK,'manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 /* Keeps this website usable offline. Touches only its own caches: other apps can share this address. */
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(V), r = await fetch(new Request('./', { cache: 'reload' })); if (!r.ok || !(await r.clone().text()).includes(PACK)) throw Error('page not ready'); await c.put('./', r);
