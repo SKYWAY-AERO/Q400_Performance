@@ -169,7 +169,7 @@ dialog#pics{max-width:min(420px,calc(100vw - 24px));height:fit-content;max-heigh
 @media(max-height:560px) and (min-width:700px){.gc{max-width:760px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px;padding:20px 24px;gap:10px 28px;align-items:center}.gc>.gb{grid-column:1;grid-row:1/9}.gc>:not(.gb){grid-column:2}.gi{width:52px;height:52px}.gi svg{width:24px;height:24px}}
 .v3.dist b{white-space:nowrap}.v3.dist:not(.sub)>div{display:block}.v3.dist:not(.sub) small{display:block}.v3.dist:not(.sub) b{font-size:clamp(20px,6.6vw,30px)}
 .cmp{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 12px}.cmp th,.cmp td{padding:8px 4px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}.cmp th:first-child{text-align:left}.cmp thead th{font-size:12px;font-weight:400;color:var(--soft)}.cmp tr.on th,.cmp tr.on td{background:var(--well);font-weight:700}.cmp tr.on th{border-left:5px solid var(--lamp,#3fd8ff);padding-left:6px}.cmp td.over{color:var(--red);font-weight:700}
-@media(min-width:760px){.calc .v3.dist:not(.sub) b{font-size:clamp(26px,3.4vw,42px)}#dsOut .dia svg{max-width:640px}}
+@media(min-width:760px){.calc .v3.dist:not(.sub) b{font-size:clamp(26px,3.4vw,42px)}#dsOut .dia svg,#oeOut .dia svg{max-width:640px}}
 @media(max-width:350px){.cmp{font-size:12px}.cmp th,.cmp td{padding:7px 2px}}
 .v3.dist+.v3.sub>div,.v3.dist.sub>div{display:block}.v3.dist+.v3.sub small,.v3.dist.sub small{display:block}
 
@@ -353,13 +353,13 @@ nav .ic{width:32px;height:32px;margin:-3px 0 -1px;transition:transform .15s}nav 
 <p class="msg caution" id="offl" hidden></p>
 <div class="msg" id="notice" hidden></div>
 <main id="main"></main>
-<p class="foot">Q400 Performance Pro 5.7. Training and reference only, not for dispatch. Developed by Samson T. © 2026 Samson T. All rights reserved.</p>
+<p class="foot">Q400 Performance Pro 5.8. Training and reference only, not for dispatch. Developed by Samson T. © 2026 Samson T. All rights reserved.</p>
 <dialog id="dlg" aria-label="Find runway"><div class="bar"><input id="q" type="search" placeholder="Airport, city or runway" aria-label="Airport, city or runway" autocomplete="off"><button class="btn" id="dlgX" type="button">Close</button></div><div id="hits"></div></dialog>
 <dialog id="pics" aria-label="Login picture"></dialog>
 <div id="toast" role="status"></div>
 
 <script id="looks" type="application/json">[{"id": "slate", "n": "Ocean Slate", "p": ["0B1620", "183346", "2A5367", "537B8E", "9AB7C1", "E3EDF0"], "light": 0}, {"id": "arctic", "n": "Arctic Harbor", "p": ["08131F", "16314A", "2E4F6B", "5F7F98", "A9BDC9", "E8EFF3"], "light": 0}, {"id": "sapphire", "n": "Sapphire Tension", "p": ["08121C", "163148", "2E5878", "5E86A8", "ADC5D8", "EEF4F8"], "light": 0}, {"id": "steward", "n": "Ocean Steward", "p": ["0B1820", "1F4551", "3E7380", "7EB1B9", "C8DDD8", "EEF4F1"], "light": 0}, {"id": "quantum", "n": "Quantum Frost", "p": ["0D1424", "22334F", "46607F", "7E99B3", "C3D3E0", "F4F8FB"], "light": 0}, {"id": "steel", "n": "Steel Teal", "p": ["0E1D21", "122E34", "2B4A50", "677E8A", "ABAFB5", "EEF0F2"], "light": 0}, {"id": "graphite", "n": "Graphite Violet", "p": ["0B0C11", "1D1F2A", "363845", "6E717F", "AEB0BB", "F3F3F7"], "light": 0}, {"id": "coral", "n": "Coral Horizon", "p": ["29191C", "5A3035", "915056", "C67F82", "E4B6B1", "FAECE6"], "light": 0}, {"id": "golden", "n": "Golden Grove", "p": ["231E11", "4A3C23", "7A6640", "B69A67", "DCC89A", "F5EFD8"], "light": 0}, {"id": "lavender", "n": "Lavender Fog", "p": ["2F2936", "584B63", "84758D", "B1A1B3", "D8CBD6", "F4EEF1"], "light": 0}, {"id": "fern", "n": "Midnight Fern", "p": ["0A1412", "17322E", "27524B", "4D7B73", "8FB8AE", "DCEBE6"], "light": 0}, {"id": "moss", "n": "Moss River", "p": ["101812", "274132", "476754", "72927E", "A9C1B3", "EDF3EE"], "light": 0}, {"id": "jade", "n": "Jade", "p": ["05261F", "08453A", "0C6B5B", "12987F", "3FC0A6", "DDF4ED"], "light": 0}, {"id": "forest", "n": "Forest Night", "p": ["0F1A16", "1C2E27", "2F4A3F", "557566", "94AE9F", "DCE7DF"], "light": 0}, {"id": "emerald", "n": "Emerald Studio", "p": ["0A2318", "123B28", "1F5A3C", "3F8A5C", "9CCBA8", "F3EFD6"], "light": 0}, {"id": "leaf", "n": "Leaf Light", "p": ["2E4A36", "5E8468", "8FB096", "BCD2BF", "DCE8DD", "F5F9F5"], "light": 1}, {"id": "sand", "n": "Sand Light", "p": ["2A2A2E", "5C5A5A", "9B8C7E", "CDB59C", "EAD6C0", "FBF1E6"], "light": 1}]</script>
-<script id="data" type="application/json"></script><i id="pack" hidden data-src="app-e6cd433039.dat" data-size="533265"></i><script>/* Website only: look before sign-in, the locked data file, install and offline use. */
+<script id="data" type="application/json"></script><i id="pack" hidden data-src="app-f3cbfe618f.dat" data-size="551308"></i><script>/* Website only: look before sign-in, the locked data file, install and offline use. */
 (function () {
 'use strict';
 const $ = s => document.querySelector(s), r = document.documentElement; let T;
@@ -404,10 +404,10 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.ser
 'use strict';
 /* Sign-in, access requests, profile and admin. Talks to Firebase over its web API, so no outside script is loaded.
    The owner is decided by the Firestore rules, not by this file. */
-const APPV = '5.7', KEY = 'AIzaSyDuizm8dZiHc-52w7jVT7hwWUKDIcedVNQ', PID = 'q400-performance';
+const APPV = '5.8', KEY = 'AIzaSyDuizm8dZiHc-52w7jVT7hwWUKDIcedVNQ', PID = 'q400-performance';
 const ID = 'https://identitytoolkit.googleapis.com/v1/accounts:', TOK = 'https://securetoken.googleapis.com/v1/token', ROOT = `projects/${PID}/databases/(default)/documents`, FS = 'https://firestore.googleapis.com/v1/' + ROOT;
 const DAY = 864e5, DAYS = [1, 3, 7, 14, 30], SK = 'q400perf.acc', PK = 'q400perf.pin', FK = 'q400perf.finger', EK = 'q400perf.mail', BK = 'q400perf.back', DK = 'q400perf.dev';
-const PAGES = { takeoff: 'Takeoff', landing: 'Landing', distance: 'Landing distance', speeds: 'Speeds', anyrwy: 'Any runway', fuel: 'Fuel uplift' };
+const PAGES = { takeoff: 'Takeoff', landing: 'Landing', distance: 'Landing distance', speeds: 'Speeds', anyrwy: 'Any runway', fuel: 'Fuel uplift', oei: 'Engine out cruise' };
 const Q = window.__q400, $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 if (!Q) return;
 const web = window.__web || null, wkey = () => ($('#wk') ? $('#wk').textContent.trim() : '') || (web && ses && ses.wk) || '';
